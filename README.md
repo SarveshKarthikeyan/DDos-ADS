@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IoT DDoS Strategic Defense Dashboard
 
 A professional web application for visualizing Game Theory models in IoT security, referencing the IEEE paper: [Game Theory Model based DDoS Attack Detection in IoT](https://ieeexplore.ieee.org/abstract/document/11082421).
@@ -32,3 +33,7 @@ This project implements a strategic analysis tool to determine the Nash Equilibr
 
 ---
 Developed as a part of the Advanced Agentic Coding Project.
+=======
+# DDos-ADS
+Core Course Project
+>>>>>>> d42e489da7bc5896839a48fee4e027f334857a9d
